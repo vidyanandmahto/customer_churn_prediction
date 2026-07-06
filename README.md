@@ -168,7 +168,6 @@ The web application allows users to:
 - Predict whether a customer is likely to churn
 - Display prediction results instantly
 
-*(Add screenshots here after uploading them.)*
 
 ---
 
