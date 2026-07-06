@@ -1,0 +1,243 @@
+/* ===================================
+   General Styling
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#667eea,#764ba2);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+
+/* ===================================
+   Main Container
+=================================== */
+
+.container{
+
+    width:100%;
+
+    max-width:1100px;
+
+}
+
+
+/* ===================================
+   Card
+=================================== */
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:35px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+
+/* ===================================
+   Heading
+=================================== */
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#333;
+
+}
+
+
+/* ===================================
+   Form Layout
+=================================== */
+
+.row{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+
+/* ===================================
+   Input Box
+=================================== */
+
+.input-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-box label{
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+    color:#444;
+
+}
+
+.input-box input,
+
+.input-box select{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+
+}
+
+
+/* ===================================
+   Focus Effect
+=================================== */
+
+.input-box input:focus,
+
+.input-box select:focus{
+
+    border-color:#667eea;
+
+    box-shadow:0 0 8px rgba(102,126,234,0.4);
+
+}
+
+
+/* ===================================
+   Button
+=================================== */
+
+.button{
+
+    text-align:center;
+
+    margin-top:30px;
+
+}
+
+.button button{
+
+    background:#667eea;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 40px;
+
+    font-size:18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.button button:hover{
+
+    background:#4d63d8;
+
+    transform:scale(1.05);
+
+}
+
+
+/* ===================================
+   Prediction Result
+=================================== */
+
+.result{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    padding:20px;
+
+    background:#eef3ff;
+
+    border-left:5px solid #667eea;
+
+    border-radius:8px;
+
+}
+
+.result h2{
+
+    color:#333;
+
+}
+
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media(max-width:768px){
+
+.row{
+
+    grid-template-columns:1fr;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+h1{
+
+    font-size:26px;
+
+}
+
+.button button{
+
+    width:100%;
+
+}
+
+}
